@@ -5,8 +5,6 @@ import Layout from "./components/Layout.jsx";
 import Login from "./pages/Login.jsx";
 import Register from "./pages/Register.jsx";
 import Dashboard from "./pages/Dashboard.jsx";
-import Resumes from "./pages/Resumes.jsx";
-import Jobs from "./pages/Jobs.jsx";
 import ScanReport from "./pages/ScanReport.jsx";
 
 export default function App() {
@@ -25,8 +23,8 @@ export default function App() {
             }
           >
             <Route path="/" element={<Dashboard />} />
-            <Route path="/resumes" element={<Resumes />} />
-            <Route path="/jobs" element={<Jobs />} />
+            <Route path="/resumes" element={<Navigate to="/#resumes" replace />} />
+            <Route path="/jobs" element={<Navigate to="/#jobs" replace />} />
             <Route path="/scans/:id" element={<ScanReport />} />
           </Route>
 
